@@ -3,20 +3,23 @@ import { Project, Service, TechnicalSkill, ProfessionalSkill, SocialLink } from 
 export const personalInfo = {
   name: "Pardeep Sharma",
   logoLetter: "P",
-  role: "Frontend Developer",
+  role: "Full-Stack Developer",
   titles: [
-    "Frontend Developer",
-    "Web Developer",
-    "Software Developer"
+    "Full-Stack Developer",
+    "Web Developer"
   ],
-  tagline: "I build clean, responsive and interactive website using modern Web technologies. Currently learning, building projects, and growing as a developer.",
+tagline: "I build responsive and user-friendly web applications using modern frontend and backend technologies. Constantly learning, building projects, and improving my skills as a Full-Stack Web Developer.",
   about: {
-    heading: "Frontend Developer",
-    p1: "I am a beginner Frontend Developer who enjoys creating clean, responsive and user-friendly websites.",
-    p2: "I have been learning HTML, CSS and Javascript and building small projects to improve my skills and understand how modern websites work.",
-    p3: "I love turning ideas into interactive web experiences and continuously learning new technologies.",
-    p4: "My goal is to become a skilled Full Stack Developer while creating simple, beautiful and meaningful digital experiences."
-  },
+  heading: "Full-Stack Web Developer",
+
+  p1: "I am an aspiring Full-Stack Web Developer passionate about building modern, responsive, and user-friendly web applications.",
+
+  p2: "I work with HTML, CSS, JavaScript, Tailwind CSS, React.js, Next.js, Node.js, and Express.js, along with databases like MongoDB, PostgreSQL, and MySQL.",
+
+  p3: "I have built personal projects involving REST APIs, authentication, database integration, application deployment, and AI chatbot integration using the Groq API.",
+
+  p4: "I enjoy solving problems, exploring new technologies, and continuously improving my development skills while building practical web applications."
+},
   contact: {
     email: "pardeepkaushik80776@gmail.com",
     phone: "+91 8930880776",
@@ -29,7 +32,7 @@ export const personalInfo = {
 export const socialLinks: SocialLink[] = [
   {
     name: "Facebook",
-    url: "https://facebook.com",
+    url: "https://www.facebook.com/profile.php?id=100055138940403",
     icon: "Facebook",
     username: "Pardeep Sharma",
     color: "#1877F2"
@@ -57,7 +60,7 @@ export const socialLinks: SocialLink[] = [
   },
   {
     name: "LinkedIn",
-    url: "https://linkedin.com/in/pardeep-sharma",
+    url: "https://www.linkedin.com/in/pardeep-kaushik-152193452/",
     icon: "Linkedin",
     username: "Pardeep Sharma",
     color: "#0077B5"
@@ -65,18 +68,18 @@ export const socialLinks: SocialLink[] = [
 ];
 
 export const servicesData: Service[] = [
-  {
-    id: "web-dev",
-    title: "Web Development",
-    description: "I build responsive and functional websites using HTML, CSS and Javascript. From API integration to dynamic content, I focus on writing clean code that delivers a smooth web experience.",
-    icon: "Code",
-    features: [
-      "Dynamic & interactive UI components",
-      "API integrations & data fetching",
-      "Clean, modular, and maintainable code",
-      "Fast page load & performance optimization"
-    ]
-  },
+{
+  id: "web-dev",
+  title: "Full-Stack Web Development",
+  description: "I build responsive and interactive web applications using React.js, Next.js, Node.js, and Express.js with database integration.",
+  icon: "Code",
+  features: [
+    "Responsive UI development",
+    "REST API integration",
+    "Backend and database integration",
+    "Authentication and deployment"
+  ]
+},
   {
     id: "ui-ux",
     title: "UI/UX Design",
@@ -198,6 +201,159 @@ export const technicalSkills: TechnicalSkill[] = [
     color: "#f97316",
     category: "tools",
     shortTag: "Tools"
+  },
+  {
+    name: "Google AI Studio",
+    level: "Familiar",
+    percentage: 60,
+    icon: "Sparkles",
+    color: "#4285f4",
+    category: "tools",
+    shortTag: "AI Studio"
+  },
+  {
+    name: "Replit",
+    level: "Familiar",
+    percentage: 60,
+    icon: "Wrench",
+    color: "#f26207",
+    category: "tools",
+    shortTag: "Replit"
+  },
+  {
+    name: "VS Code",
+    level: "Familiar",
+    percentage: 60,
+    icon: "Code2",
+    color: "#007acc",
+    category: "tools",
+    shortTag: "VS Code"
+  },
+  {
+    name: "Next.js",
+    level: "Familiar",
+    percentage: 60,
+    icon: "Code2",
+    color: "#ffffff",
+    category: "frontend",
+    shortTag: "Next.js"
+  },
+  {
+    name: "REST API",
+    level: "Familiar",
+    percentage: 60,
+    icon: "Globe",
+    color: "#10b981",
+    category: "backend",
+    shortTag: "REST API"
+  },
+  {
+    name: "MongoDB",
+    level: "Familiar",
+    percentage: 60,
+    icon: "Database",
+    color: "#47a248",
+    category: "backend",
+    shortTag: "MongoDB"
+  },
+  {
+    name: "PostgreSQL",
+    level: "Familiar",
+    percentage: 60,
+    icon: "HardDrive",
+    color: "#4169e1",
+    category: "backend",
+    shortTag: "PostgreSQL"
+  },
+  {
+    name: "MySQL",
+    level: "Familiar",
+    percentage: 60,
+    icon: "HardDrive",
+    color: "#00758f",
+    category: "backend",
+    shortTag: "MySQL"
+  },
+  {
+    name: "Redis",
+    level: "Familiar",
+    percentage: 60,
+    icon: "Boxes",
+    color: "#d82c20",
+    category: "backend",
+    shortTag: "Redis"
+  },
+  {
+    name: "JWT Authentication",
+    level: "Familiar",
+    percentage: 60,
+    icon: "Server",
+    color: "#7c3aed",
+    category: "backend",
+    shortTag: "JWT"
+  },
+  {
+    name: "Netlify",
+    level: "Familiar",
+    percentage: 60,
+    icon: "Globe",
+    color: "#00c7b7",
+    category: "devops",
+    shortTag: "Netlify"
+  },
+  {
+    name: "Vercel",
+    level: "Familiar",
+    percentage: 60,
+    icon: "Globe",
+    color: "#ffffff",
+    category: "devops",
+    shortTag: "Vercel"
+  },
+  {
+    name: "Render",
+    level: "Familiar",
+    percentage: 60,
+    icon: "Globe",
+    color: "#46e3b7",
+    category: "devops",
+    shortTag: "Render"
+  },
+  {
+    name: "Cloudinary",
+    level: "Familiar",
+    percentage: 60,
+    icon: "HardDrive",
+    color: "#3448c5",
+    category: "cloud",
+    shortTag: "Cloudinary"
+  },
+  {
+    name: "Neon",
+    level: "Familiar",
+    percentage: 60,
+    icon: "HardDrive",
+    color: "#00e599",
+    category: "cloud",
+    shortTag: "Neon"
+  },
+  {
+    name: "TiDB",
+    level: "Familiar",
+    percentage: 60,
+    icon: "HardDrive",
+    color: "#e54d42",
+    category: "cloud",
+    shortTag: "TiDB"
+  },
+  {
+    name: "MongoDB Atlas",
+    level: "Familiar",
+    percentage: 60,
+    icon: "Database",
+    color: "#00ed64",
+    category: "cloud",
+    shortTag: "MongoDB Atlas"
   }
 ];
 
@@ -281,23 +437,6 @@ export const projectsData: Project[] = [
     iconName: "Film"
   },
   {
-    id: "todaysweathersky",
-    title: "Todays Weather Sky",
-    category: "weather app",
-    description: "This weather application provides real-time updates and simple forecasts in a clean dashboard format. It helps users quickly understand current weather conditions, and plan their day better.",
-    liveUrl: "https://todaysweathersky.netlify.app/",
-    tags: ["Weather API", "Live Forecast", "Geolocation", "Dynamic Cards"],
-    features: [
-      "Real-time temperature, humidity, wind, and UV index",
-      "5-day forecast with intuitive weather condition icons",
-      "Search any city worldwide with automatic suggestions",
-      "Visual backdrop shifting based on day/night weather conditions"
-    ],
-    gradient: "from-sky-500/20 via-emerald-500/10 to-transparent",
-    accentColor: "#0ea5e9",
-    iconName: "CloudSun"
-  },
-  {
     id: "amazonclone",
     title: "Amazon Clone",
     category: "E-Commerce UI",
@@ -315,20 +454,56 @@ export const projectsData: Project[] = [
     iconName: "ShoppingCart"
   },
   {
-    id: "noteapp",
-    title: "Note App",
-    category: "Web Utility",
-    description: "A clean, modern note-taking application designed for quick ideas, reminders, and daily task management. Features instant note creation, tag categorization, search filtering, and local data persistence.",
-    liveUrl: "https://writesnote.netlify.app/",
-    tags: ["JavaScript", "Local Storage", "Tailwind CSS", "CRUD Operations", "Productivity"],
-    features: [
-      "Instant note creation, editing, and pinned priority notes",
-      "Live search and tag-based filtering across all saved entries",
-      "Auto-save with persistent local storage support",
-      "Minimalist card grid layout with custom color tags"
-    ],
-    gradient: "from-emerald-500/25 via-teal-500/10 to-transparent",
-    accentColor: "#10b981",
-    iconName: "NotebookPen"
-  }
+  id: "employee-management",
+  title: "Employee Management System",
+  category: "Full-Stack Web App",
+  description: "A full-stack employee management application designed to manage employee records, departments, attendance, and salary details with an interactive dashboard.",
+  liveUrl: "https://employees-management-syst.vercel.app/",
+  tags: [
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "PostgreSQL",
+    "REST API",
+    "Tailwind CSS"
+  ],
+  features: [
+    "Employee and department management",
+    "Attendance tracking",
+    "Salary management",
+    "Interactive dashboard with statistics",
+    "JWT-based admin authentication",
+    "REST API and database integration"
+  ],
+  gradient: "from-violet-500/25 via-purple-500/10 to-transparent",
+  accentColor: "#8b5cf6",
+  iconName: "Users"
+},
+  {
+  id: "voting-app",
+  title: "Online Voting System",
+  category: "Full-Stack Web App",
+  description: "A full-stack online voting application that allows users to register, verify their email, and participate in elections securely. Includes admin management and an AI-powered chatbot using the Groq API.",
+  liveUrl: "https://voting-app-delta.vercel.app/",
+  tags: [
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "JWT Authentication",
+    "Groq API"
+  ],
+  features: [
+    "User registration and email OTP verification",
+    "Secure login with JWT authentication",
+    "Admin management of users, candidates, and elections",
+    "Voting and election management",
+    "AI-powered chatbot using Groq API",
+    "Profile and image management"
+  ],
+  gradient: "from-blue-500/25 via-indigo-500/10 to-transparent",
+  accentColor: "#6366f1",
+  iconName: "Vote"
+},
+
 ];

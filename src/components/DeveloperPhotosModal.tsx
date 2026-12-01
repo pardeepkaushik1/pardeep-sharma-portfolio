@@ -30,29 +30,13 @@ const DEFAULT_PHOTOS: PhotoItem[] = [
     id: "photo-1",
     title: "The Developer Behind the Code",
     subtitle: "• Pardeep Sharma",
-    src: "/images/img1.webp",
-  
+    src: "/images/developer.2.jpeg",
   },
   {
     id: "photo-2",
     title: "The Developer Behind the Code",
     subtitle: "• Pardeep Sharma",
-    src: "/images/img2.webp",
-   
-  },
-  {
-    id: "photo-3",
-    title: "The Developer Behind the Code",
-    subtitle: "• Pardeep Sharma",
-    src: "/images/img3.webp",
-   
-  },
-  {
-    id: "photo-4",
-    title: "The Developer Behind the Code",
-    subtitle: "• Pardeep Sharma",
-    src: "/images/img4.webp",
-   
+    src: "/images/developer.1.jpeg",
   },
 ];
 
@@ -190,14 +174,14 @@ export const DeveloperPhotosModal: React.FC<DeveloperPhotosModalProps> = ({
               transition={{ duration: 0.2, ease: "easeOut" }}
               className="relative max-h-full max-w-full flex flex-col items-center justify-center z-10"
             >
-              <div className="relative rounded-xl sm:rounded-2xl overflow-hidden shadow-2xl border-2 border-cyan-500/40 bg-slate-900 shadow-cyan-950/60 group">
+              <div className="relative w-[72vw] sm:w-[320px] md:w-90 aspect-4/5 max-h-[38vh] sm:max-h-[48vh] md:max-h-[52vh] rounded-xl sm:rounded-2xl overflow-hidden shadow-2xl border-2 border-cyan-500/40 bg-slate-900 shadow-cyan-950/60 group">
                 {!isImageFailed ? (
                   <img
                     src={activeImageSrc}
                     alt={currentPhoto.title}
                     referrerPolicy="no-referrer"
                     loading="eager"
-                    className="max-h-[38vh] sm:max-h-[48vh] md:max-h-[52vh] max-w-[82vw] sm:max-w-md md:max-w-lg w-auto h-auto aspect-4/5 object-cover sm:object-contain block transition-transform duration-300 group-hover:scale-[1.01]"
+                    className="w-full h-full object-contain block transition-transform duration-300 group-hover:scale-[1.01]"
                     onError={() => {
                       setFailedImages((prev) => ({
                         ...prev,
@@ -206,15 +190,14 @@ export const DeveloperPhotosModal: React.FC<DeveloperPhotosModalProps> = ({
                     }}
                   />
                 ) : (
-                  <div className="w-[72vw] sm:w-[320px] md:w-90 aspect-4/5 flex flex-col items-center justify-center p-5 bg-linear-to-b from-slate-900 via-slate-950 to-slate-900 text-center select-none">
+                  <div className="w-full h-full flex flex-col items-center justify-center p-5 bg-linear-to-b from-slate-900 via-slate-950 to-slate-900 text-center select-none">
                     <div className="w-14 h-14 sm:w-18 sm:h-18 rounded-2xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 mb-3 shadow-[0_0_24px_rgba(6,182,212,0.25)]">
                       <Camera className="w-7 h-7 sm:w-9 sm:h-9 text-cyan-400" />
                     </div>
-                   
+
                     <h4 className="text-sm sm:text-base font-bold text-white mb-1.5">
                       {currentPhoto.title}
                     </h4>
-                   
                   </div>
                 )}
 
@@ -223,11 +206,11 @@ export const DeveloperPhotosModal: React.FC<DeveloperPhotosModalProps> = ({
 
                 {/* Badge Overlay on Image */}
                 <div className="absolute bottom-2 left-2 right-2 sm:bottom-3 sm:left-3 sm:right-3 flex items-center justify-between pointer-events-none">
-                  <div className="px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full bg-slate-950/85 backdrop-blur-md border border-cyan-500/40 text-cyan-300 text-[9px] sm:text-xs font-mono font-medium flex items-center gap-1.5 shadow-lg">
+                  <div className="w-28 h-6 sm:w-36 sm:h-8 shrink-0 rounded-full bg-slate-950/85 backdrop-blur-md border border-cyan-500/40 text-cyan-300 text-[9px] sm:text-xs font-mono font-medium flex items-center justify-center gap-1.5 shadow-lg">
                     <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse" />
                     <span>Pardeep Sharma</span>
                   </div>
-                  <span className="px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full bg-slate-950/85 backdrop-blur-md border border-slate-700 text-slate-300 text-[9px] sm:text-[11px] font-mono shadow-lg">
+                  <span className="w-14 h-6 sm:w-20 sm:h-8 shrink-0 rounded-full bg-slate-950/85 backdrop-blur-md border border-slate-700 text-slate-300 text-[9px] sm:text-[11px] font-mono flex items-center justify-center shadow-lg">
                     {currentIndex + 1} of {DEFAULT_PHOTOS.length}
                   </span>
                 </div>
@@ -260,7 +243,6 @@ export const DeveloperPhotosModal: React.FC<DeveloperPhotosModalProps> = ({
                 <span>{currentPhoto.title}</span>
                 <CheckCircle2 className="w-3.5 h-3.5 text-cyan-400 inline shrink-0" />
               </h4>
-             
             </div>
 
             <div className="flex items-center gap-1 sm:gap-2 shrink-0">

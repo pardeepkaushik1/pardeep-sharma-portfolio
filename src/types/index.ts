@@ -25,7 +25,7 @@ export interface TechnicalSkill {
   percentage: number;
   icon: string;
   color: string;
-  category: 'frontend' | 'backend' | 'database' | 'tools';
+  category: 'frontend' | 'backend' | 'database' | 'tools' | 'devops' | 'cloud';
   shortTag?: string;
 }
 

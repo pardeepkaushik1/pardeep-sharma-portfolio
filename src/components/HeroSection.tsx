@@ -178,7 +178,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ darkMode, onOpenResume
 
               <a
                 id="hero-download-cv-btn"
-                href="/resume.html"
+                href="/resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto px-7 py-3.5 rounded-xl font-semibold border transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer hover:scale-[1.02] active:scale-[0.98] bg-slate-900 border-slate-700 text-slate-200 hover:bg-slate-800 hover:border-cyan-500/50 hover:text-cyan-300 shadow-md"
@@ -224,14 +224,14 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ darkMode, onOpenResume
                 </div>
 
                 {/* Floating Orbit Floating Badges */}
-                <motion.div
+                {/* <motion.div
                   animate={{ y: [0, -8, 0] }}
                   transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }}
                   className="absolute -top-2 -right-2 sm:top-2 sm:-right-4 px-3.5 py-1.5 rounded-full bg-slate-950/90 border border-cyan-500/40 text-cyan-300 text-xs font-mono font-semibold backdrop-blur-md shadow-lg shadow-cyan-950/50 flex items-center gap-1.5"
                 >
                   <Atom className="w-4 h-4 text-cyan-400 animate-spin" style={{ animationDuration: '6s' }} />
                   <span>React Dev</span>
-                </motion.div>
+                </motion.div> */}
 
                 <motion.div
                   animate={{ y: [0, 8, 0] }}
@@ -239,7 +239,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ darkMode, onOpenResume
                   className="absolute -bottom-2 -left-2 sm:bottom-4 sm:-left-4 px-3.5 py-1.5 rounded-full bg-slate-950/90 border border-emerald-500/40 text-emerald-300 text-xs font-mono font-semibold backdrop-blur-md shadow-lg shadow-emerald-950/50 flex items-center gap-1.5"
                 >
                   <Sparkles className="w-3.5 h-3.5 text-emerald-400" />
-                  <span>Web Developer</span>
+                  <span> full Stack Web Developer</span>
                 </motion.div>
               </div>
             </div>

@@ -5,13 +5,12 @@ import {
   Globe,
   Calendar,
   Film,
-  CloudSun,
   ShoppingCart,
-  NotebookPen,
   X,
   CheckCircle2,
   ArrowUpRight,
-  Code2
+  Vote,
+  Users
 } from 'lucide-react';
 import { projectsData } from '../data/portfolioData';
 import { Project } from '../types';
@@ -32,14 +31,12 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ darkMode }) =>
         return <Calendar className="w-6 h-6 text-amber-400" />;
       case 'Film':
         return <Film className="w-6 h-6 text-rose-400" />;
-      case 'CloudSun':
-        return <CloudSun className="w-6 h-6 text-sky-400" />;
       case 'ShoppingCart':
         return <ShoppingCart className="w-6 h-6 text-amber-400" />;
-      case 'NotebookPen':
-        return <NotebookPen className="w-6 h-6 text-emerald-400" />;
+       case 'Users':
+      return <Users className="w-6 h-6 text-emerald-400" />;
       default:
-        return <Code2 className="w-6 h-6 text-cyan-400" />;
+        return <Vote className="w-6 h-6 text-cyan-400" />;
     }
   };
 

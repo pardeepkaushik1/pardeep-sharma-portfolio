@@ -25,7 +25,7 @@ interface SkillsSectionProps {
   darkMode: boolean;
 }
 
-type TechCategory = 'all' | 'frontend' | 'backend' | 'tools';
+type TechCategory = 'all' | 'frontend' | 'backend' | 'tools' | 'devops' | 'cloud';
 
 export const SkillsSection: React.FC<SkillsSectionProps> = ({ darkMode }) => {
   const [activeTab, setActiveTab] = useState<'all' | 'technical' | 'professional'>('all');
@@ -44,6 +44,29 @@ export const SkillsSection: React.FC<SkillsSectionProps> = ({ darkMode }) => {
       case 'react.js':
       case 'react':
         return <Atom className="w-4 h-4 text-cyan-400 flex-shrink-0" />;
+      case 'mongodb atlas':
+      case 'mongodb':
+        return <Database className="w-4 h-4 text-emerald-400 flex-shrink-0" />;
+      case 'postgresql':
+      case 'mysql':
+      case 'neon':
+      case 'tidb':
+      case 'cloudinary':
+        return <HardDrive className="w-4 h-4 text-blue-400 flex-shrink-0" />;
+      case 'redis':
+        return <Boxes className="w-4 h-4 text-pink-400 flex-shrink-0" />;
+      case 'google ai studio':
+        return <Sparkles className="w-4 h-4 text-indigo-400 flex-shrink-0" />;
+      case 'replit':
+      case 'vs code':
+        return <Wrench className="w-4 h-4 text-orange-400 flex-shrink-0" />;
+      case 'rest api':
+      case 'netlify':
+      case 'vercel':
+      case 'render':
+        return <Globe className="w-4 h-4 text-emerald-400 flex-shrink-0" />;
+      case 'jwt authentication':
+        return <Server className="w-4 h-4 text-sky-400 flex-shrink-0" />;
       case 'node.js & express':
       case 'node.js':
       case 'nodejs':
@@ -69,8 +92,6 @@ export const SkillsSection: React.FC<SkillsSectionProps> = ({ darkMode }) => {
         return <Braces className="w-4 h-4 text-amber-400 flex-shrink-0" />;
       case 'dom manipulation':
         return <Sparkles className="w-4 h-4 text-indigo-400 flex-shrink-0" />;
-      case 'mongodb':
-        return <Database className="w-4 h-4 text-emerald-400 flex-shrink-0" />;
       case 'sql & relational':
         return <HardDrive className="w-4 h-4 text-blue-400 flex-shrink-0" />;
       case 'async storage / cache':
@@ -87,12 +108,16 @@ export const SkillsSection: React.FC<SkillsSectionProps> = ({ darkMode }) => {
   const frontendCount = technicalSkills.filter((s) => s.category === 'frontend').length;
   const backendCount = technicalSkills.filter((s) => s.category === 'backend').length;
   const toolsCount = technicalSkills.filter((s) => s.category === 'tools').length;
+  const devopsCount = technicalSkills.filter((s) => s.category === 'devops').length;
+  const cloudCount = technicalSkills.filter((s) => s.category === 'cloud').length;
 
   const filterButtons: { label: string; key: TechCategory; count: number }[] = [
     { label: 'All Tech', key: 'all', count: allCount },
     { label: 'Frontend', key: 'frontend', count: frontendCount },
     ...(backendCount > 0 ? [{ label: 'Backend', key: 'backend' as TechCategory, count: backendCount }] : []),
-    { label: 'Tools', key: 'tools', count: toolsCount }
+    { label: 'Tools & AI', key: 'tools', count: toolsCount },
+    ...(devopsCount > 0 ? [{ label: 'DevOps & Hosting', key: 'devops' as TechCategory, count: devopsCount }] : []),
+    ...(cloudCount > 0 ? [{ label: 'App & Cloud', key: 'cloud' as TechCategory, count: cloudCount }] : [])
   ];
 
   const filteredSkills =
@@ -227,7 +252,7 @@ export const SkillsSection: React.FC<SkillsSectionProps> = ({ darkMode }) => {
                     </div>
 
                     {/* Filtered 2-Column Progress Grid - Fully fills vertical height */}
-                    <div className="flex-1 flex flex-col justify-between">
+                    <div className="max-h-[55rem] overflow-y-auto overscroll-contain pr-2 sm:max-h-[28rem]">
                       <AnimatePresence mode="wait">
                         <motion.div
                           key={techFilter}
@@ -235,7 +260,7 @@ export const SkillsSection: React.FC<SkillsSectionProps> = ({ darkMode }) => {
                           animate={{ opacity: 1, y: 0 }}
                           exit={{ opacity: 0, y: -8 }}
                           transition={{ duration: 0.25 }}
-                          className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-3.5 flex-1 content-between"
+                          className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-3.5"
                         >
                           {filteredSkills.map((skill, index) => (
                             <div
