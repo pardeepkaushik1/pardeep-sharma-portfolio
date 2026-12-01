@@ -13,13 +13,11 @@ import { ProjectsSection } from './components/ProjectsSection';
 import { ContactSection } from './components/ContactSection';
 import { FooterSection } from './components/FooterSection';
 import { QRModal } from './components/QRModal';
-import { ResumeModal } from './components/ResumeModal';
 import { Toast } from './components/Toast';
 
 export default function App() {
   const [darkMode, setDarkMode] = useState<boolean>(true);
   const [qrModalOpen, setQrModalOpen] = useState(false);
-  const [resumeModalOpen, setResumeModalOpen] = useState(false);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
 
   const showToast = (msg: string) => {
@@ -60,13 +58,11 @@ export default function App() {
         {/* 1. Hero Section with 3D WebGL Canvas & Typing Text */}
         <HeroSection
           darkMode={darkMode}
-          onOpenResume={() => setResumeModalOpen(true)}
         />
 
         {/* 2. About Me Section */}
         <AboutSection
           darkMode={darkMode}
-          onOpenResume={() => setResumeModalOpen(true)}
         />
 
         {/* 3. Services Section */}
@@ -93,13 +89,6 @@ export default function App() {
         isOpen={qrModalOpen}
         onClose={() => setQrModalOpen(false)}
         darkMode={darkMode}
-      />
-
-      <ResumeModal
-        isOpen={resumeModalOpen}
-        onClose={() => setResumeModalOpen(false)}
-        darkMode={darkMode}
-        showToast={showToast}
       />
 
       {/* Global Toast Alerts */}

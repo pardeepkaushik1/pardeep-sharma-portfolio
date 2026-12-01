@@ -15,12 +15,10 @@ import { DeveloperPhotosModal } from "./DeveloperPhotosModal";
 
 interface AboutSectionProps {
   darkMode: boolean;
-  onOpenResume: () => void;
 }
 
 export const AboutSection: React.FC<AboutSectionProps> = ({
   darkMode,
-  onOpenResume,
 }) => {
   const [devPhotosOpen, setDevPhotosOpen] = useState(false);
   const highlights = [

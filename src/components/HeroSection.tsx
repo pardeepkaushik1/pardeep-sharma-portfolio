@@ -32,10 +32,9 @@ const WhatsAppIcon = ({ className = "w-5 h-5" }: { className?: string }) => (
 
 interface HeroSectionProps {
   darkMode: boolean;
-  onOpenResume: () => void;
 }
 
-export const HeroSection: React.FC<HeroSectionProps> = ({ darkMode, onOpenResume }) => {
+export const HeroSection: React.FC<HeroSectionProps> = ({ darkMode }) => {
   // Typewriter effect
   const [currentTitleIndex, setCurrentTitleIndex] = useState(0);
   const [currentText, setCurrentText] = useState('');
