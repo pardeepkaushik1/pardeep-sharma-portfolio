@@ -60,7 +60,7 @@ export const socialLinks: SocialLink[] = [
   },
   {
     name: "LinkedIn",
-    url: "https://www.linkedin.com/in/pardeep-kaushik-152193452/",
+    url: "https://www.linkedin.com/in/pardeepsharma1/",
     icon: "Linkedin",
     username: "Pardeep Sharma",
     color: "#0077B5"
