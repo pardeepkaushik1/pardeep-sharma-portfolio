@@ -26,14 +26,20 @@ interface PhotoItem {
 // 4 High-resolution developer portrait images in standard <img> tags
 // You can easily change any 'src' URL below to your own photo link anytime
 const DEFAULT_PHOTOS: PhotoItem[] = [
-  {
+   {
     id: "photo-1",
+    title: "The Developer Behind the Code",
+    subtitle: "• Pardeep Sharma",
+    src: "/images/developer.3.jpeg",
+  },
+   {
+    id: "photo-2",
     title: "The Developer Behind the Code",
     subtitle: "• Pardeep Sharma",
     src: "/images/developer.2.jpeg",
   },
   {
-    id: "photo-2",
+    id: "photo-3",
     title: "The Developer Behind the Code",
     subtitle: "• Pardeep Sharma",
     src: "/images/developer.1.jpeg",
@@ -178,7 +184,7 @@ export const DeveloperPhotosModal: React.FC<DeveloperPhotosModalProps> = ({
                 {!isImageFailed ? (
                   <img
                     src={activeImageSrc}
-                    alt={currentPhoto.title}
+                    alt="Pardeep Sharma, Full Stack Developer"
                     referrerPolicy="no-referrer"
                     loading="eager"
                     className="w-full h-full object-contain block transition-transform duration-300 group-hover:scale-[1.01]"
