@@ -188,7 +188,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
               {/* CV Button at the bottom */}
               <div className="pt-4 mt-4 border-t border-slate-800/80 relative z-10">
                 <a
-                  href="../../public/Pardeep Sharma Resume.pdf"
+                  href="/Pardeep Sharma Resume.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full py-2.5 px-4 rounded-xl bg-cyan-500/15 border border-cyan-500/40 text-cyan-400 hover:bg-cyan-500/25 transition-all text-xs sm:text-sm font-semibold flex items-center justify-center gap-2 cursor-pointer"
